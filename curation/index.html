@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#F5F4F0" />
 <title>대구여행 큐레이션 · 노멀캐비넷 교동점</title>
-<meta name="description" content="호텔 노멀캐비넷 교동점이 고른 대구 36곳 — 로컬 맛집, 카페와 바, 러닝 코스, 명소와 야경, 편의·약국·마트. 거리·영업시간·지도 링크까지 한 장에. 한국어 / English / 中文." />
+<meta name="description" content="호텔 노멀캐비넷 교동점이 고른 대구 52곳 — 로컬 맛집, 카페와 바, 러닝 코스, 명소와 야경, 편의·약국·마트. 거리·영업시간·지도 링크까지 한 장에. 한국어 / English / 中文." />
 <meta property="og:title" content="대구여행 큐레이션 · normal cabinet." />
-<meta property="og:description" content="교동에서 걷고 달리고 먹는 36곳 — 3개 언어, 지도 링크 포함." />
+<meta property="og:description" content="교동에서 걷고 달리고 먹는 52곳 — 3개 언어, 지도 링크 포함." />
 <meta property="og:type" content="website" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F5F4F0'/%3E%3Crect x='5' y='7' width='22' height='2.6' fill='%2318181B'/%3E%3Crect x='5' y='13' width='22' height='2.6' fill='%2318181B'/%3E%3Crect x='5' y='19' width='14' height='2.6' fill='%23B45342'/%3E%3C/svg%3E" />
 <link rel="preload" as="image" href="assets/hero.jpg" />
@@ -160,6 +160,23 @@
   .mapbtn svg{width:10px;height:10px;opacity:.7;flex:none}
   .mapbtn:hover{background:var(--ink);color:#F5F4F0;border-color:var(--ink)}
 
+  /* ── running loop feature ── */
+  .run-feature{
+    background:var(--card);border:1px solid var(--hairline);border-radius:2px;
+    padding:20px;margin:0 0 18px;
+  }
+  .run-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 14px;margin-bottom:14px}
+  .run-tag{font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);border:1px solid var(--terra);padding:3px 8px 2px}
+  .run-title{margin:6px 0 3px;font-size:20px;font-weight:700;letter-spacing:-.025em;line-height:1.25}
+  .run-meta{margin:0;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .run-map{display:block;overflow:hidden;border:1px solid var(--hairline);background:#E7E3DB;margin:0 0 16px}
+  .run-map img{width:100%;height:auto;display:block}
+  .run-tips{display:grid;gap:12px;grid-template-columns:1fr}
+  @media(min-width:800px){.run-tips{grid-template-columns:repeat(3,1fr)}}
+  .run-tip{border-top:1px solid var(--hairline);padding-top:10px}
+  .run-tip h4{margin:0 0 5px;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink)}
+  .run-tip p{margin:0;font-size:12.5px;line-height:1.6;color:var(--ink-soft)}
+
   /* ── routes ── */
   .routes{margin-top:56px;padding:0 0 8px}
   .routes .sec-head{border-top:1px solid var(--ink)}
@@ -257,7 +274,7 @@
   </footer>
 </main>
 
-<script src="assets/data.js?v=2026-11-16c"></script>
+<script src="assets/data.js?v=2026-12-02"></script>
 <script>
 (function(){
   "use strict";
@@ -265,16 +282,16 @@
   var T = {
     ko: {
       title: "대구여행 큐레이션 · 노멀캐비넷 교동점",
-      desc: "호텔 노멀캐비넷 교동점이 고른 대구 36곳 — 로컬 맛집, 카페와 바, 러닝 코스, 명소와 야경, 편의·약국·마트. 거리·영업시간·지도 링크까지 한 장에.",
+      desc: "호텔 노멀캐비넷 교동점이 고른 대구 52곳 — 로컬 맛집, 카페와 바, 러닝 코스, 명소와 야경, 편의·약국·마트. 거리·영업시간·지도 링크까지 한 장에.",
       hdrTitle: "대구여행 큐레이션",
       eyebrow: "HOTEL NORMAL CABINET · GYODONG · EST 2026 12 01",
       h1: "대구, 하루는<br><em>이렇게.</em>",
-      lede: "노멀캐비넷 교동점이 손님에게 건네는 대구 안내. 교동 골목에서 걸어 나가며 고른 36곳 — 줄 서는 대표 맛집부터 로컬만 아는 작은 바, 새벽의 편의점과 약국까지. 거리와 영업시간, 지도 링크를 한 장에 담았습니다.",
+      lede: "노멀캐비넷 교동점이 손님에게 건네는 대구 안내. 교동 골목에서 걸어 나가며 고른 52곳 — 줄 서는 대표 맛집부터 로컬만 아는 작은 바, 새벽의 편의점과 약국까지. 거리와 영업시간, 지도 링크를 한 장에 담았습니다.",
       baseLabel: "기준 숙소",
       baseAddr: "노멀캐비넷 교동점 · 대구 중구 교동2길 29-11",
       baseNote: "중앙로역·대구역 도보 10분",
       artCap: "Ordinary objects, better spaces",
-      chips: ["36곳", "5 카테고리", "3개 동선", "지도 링크"],
+      chips: ["52곳", "5 카테고리", "3개 동선", "지도 링크"],
       all: "전체", routes: "동선",
       tabFood: "맛집", tabCafe: "카페·바", tabRun: "러닝·산책", tabSpots: "명소·전시", tabEss: "편의·약국·마트",
       badgeF: "대표 유명", badgeH: "숨은 로컬 픽", badgeP: "생활 편의",
@@ -283,22 +300,22 @@
       routesTitle: "추천 동선",
       routesSub: "시간대와 이동 시간까지 맞춘 세 개의 코스. 각 정차지를 누르면 바로 지도로 이동합니다. 그대로 따라가도 되고, 순서만 바꿔도 됩니다.",
       footAddr: "노멀캐비넷 교동점 · 대구 중구 교동2길 29-11",
-      footFine: "영업시간·휴무·요금은 2026년 11월 16일 지도 조회 기준입니다. 소규모 매장은 임시휴무가 잦으니 방문 당일 네이버 지도나 인스타그램에서 한 번 더 확인해 주세요. 지도 버튼을 누르면 해당 장소의 실제 지도로 이동합니다.",
+      footFine: "영업시간·휴무·요금은 2026년 12월 2일 지도 조회 기준입니다. 소규모 매장은 임시휴무가 잦으니 방문 당일 네이버 지도나 인스타그램에서 한 번 더 확인해 주세요. 지도 버튼을 누르면 해당 장소의 실제 지도로 이동합니다.",
       toTop: "위로",
       openMap: "지도에서 열기"
     },
     en: {
       title: "Daegu Curation · normal cabinet. Gyodong",
-      desc: "36 places chosen by normal cabinet. Gyodong — local food, cafés and bars, running routes, sights and night views, plus convenience stores, pharmacies and supermarkets, with distances, hours and map links.",
+      desc: "52 places chosen by normal cabinet. Gyodong — local food, cafés and bars, running routes, sights and night views, plus convenience stores, pharmacies and supermarkets, with distances, hours and map links.",
       hdrTitle: "Daegu Curation",
       eyebrow: "HOTEL NORMAL CABINET · GYODONG · EST 2026 12 01",
       h1: "A day in Daegu,<br><em>like this.</em>",
-      lede: "A Daegu guide from normal cabinet. Gyodong: 36 places picked by walking out of the alleys — from the queues worth joining to small bars only locals know, plus the pharmacy that closes last and the 24-hour mart. Distances, hours and map links, all on one page.",
+      lede: "A Daegu guide from normal cabinet. Gyodong: 52 places picked by walking out of the alleys — from the queues worth joining to small bars only locals know, plus the pharmacy that closes last and the 24-hour mart. Distances, hours and map links, all on one page.",
       baseLabel: "From",
       baseAddr: "Normal Cabinet Gyodong · 29-11, Gyodong 2-gil, Jung-gu, Daegu",
       baseNote: "10 min walk from Jungangno / Daegu Stn.",
       artCap: "Ordinary objects, better spaces",
-      chips: ["36 places", "5 categories", "3 routes", "Map links"],
+      chips: ["52 places", "5 categories", "3 routes", "Map links"],
       all: "All", routes: "Routes",
       tabFood: "Food", tabCafe: "Cafés & Bars", tabRun: "Running", tabSpots: "Sights", tabEss: "Convenience & Mart",
       badgeF: "Signature", badgeH: "Local pick", badgeP: "Everyday",
@@ -307,22 +324,22 @@
       routesTitle: "Suggested routes",
       routesSub: "Three courses timed hour by hour, with the walking and driving legs worked in. Tap any stop to open it straight in the map. Follow it as written or just swap the order.",
       footAddr: "Normal Cabinet Gyodong · 29-11, Gyodong 2-gil, Jung-gu, Daegu",
-      footFine: "Hours, closing days and prices were checked on maps on 16 November 2026. Small places close without notice, so check Naver Map or Instagram on the day. Each map button opens the actual location in the map service.",
+      footFine: "Hours, closing days and prices were checked on maps on 2 December 2026. Small places close without notice, so check Naver Map or Instagram on the day. Each map button opens the actual location in the map service.",
       toTop: "Back to top",
       openMap: "Open in map"
     },
     zh: {
       title: "大邱旅行策展 · normal cabinet. 校洞店",
-      desc: "normal cabinet. 校洞店为住客挑选的大邱36处 — 本地美食、咖啡与酒吧、跑步路线、景点与夜景，以及便利店、药局、超市，附距离、营业时间与地图链接。",
+      desc: "normal cabinet. 校洞店为住客挑选的大邱52处 — 本地美食、咖啡与酒吧、跑步路线、景点与夜景，以及便利店、药局、超市，附距离、营业时间与地图链接。",
       hdrTitle: "大邱旅行策展",
       eyebrow: "HOTEL NORMAL CABINET · GYODONG · EST 2026 12 01",
       h1: "在大邱的一天，<br><em>就这样。</em>",
-      lede: "这是 normal cabinet. 校洞店为住客准备的大邱指南。从校洞胡同走出去挑出的36处——从值得排队的招牌店到只有本地人知道的小酒吧，再到营业到最晚的药局与24小时便利店。距离、营业时间与地图链接，一页搞定。",
+      lede: "这是 normal cabinet. 校洞店为住客准备的大邱指南。从校洞胡同走出去挑出的52处——从值得排队的招牌店到只有本地人知道的小酒吧，再到营业到最晚的药局与24小时便利店。距离、营业时间与地图链接，一页搞定。",
       baseLabel: "出发点",
       baseAddr: "Normal Cabinet 校洞店 · 大邱中区校洞2街 29-11",
       baseNote: "中央路站、大邱站步行10分钟",
       artCap: "Ordinary objects, better spaces",
-      chips: ["36处", "5个分类", "3条路线", "地图链接"],
+      chips: ["52处", "5个分类", "3条路线", "地图链接"],
       all: "全部", routes: "路线",
       tabFood: "美食", tabCafe: "咖啡酒吧", tabRun: "跑步散步", tabSpots: "景点展览", tabEss: "便利店·药局·超市",
       badgeF: "人气名店", badgeH: "本地私藏", badgeP: "生活便利",
@@ -331,7 +348,7 @@
       routesTitle: "推荐路线",
       routesSub: "按小时排好、连移动时间也算过的三条路线。点击每一站即可直接跳转到地图。照着走可以，换个顺序也可以。",
       footAddr: "Normal Cabinet 校洞店 · 大邱中区校洞2街 29-11",
-      footFine: "营业时间、休息日与价格以2026年11月16日地图信息为准。小店临时休息较多，建议当天在 Naver 地图或 Instagram 再确认一次。点击地图按钮会打开该地点的实际地图。",
+      footFine: "营业时间、休息日与价格以2026年12月2日地图信息为准。小店临时休息较多，建议当天在 Naver 地图或 Instagram 再确认一次。点击地图按钮会打开该地点的实际地图。",
       toTop: "回到顶部",
       openMap: "在地图中打开"
     }
@@ -361,13 +378,14 @@
 
   function buildTabs(){
     var t = T[lang];
+    var cnt = function(cid){ return U.places.filter(function(p){ return p.c === cid; }).length; };
     var items = [
       { id: "all", label: t.all, n: U.places.length },
-      { id: "food", label: t.tabFood, n: 8 },
-      { id: "cafe", label: t.tabCafe, n: 7 },
-      { id: "run", label: t.tabRun, n: 6 },
-      { id: "spots", label: t.tabSpots, n: 8 },
-      { id: "ess", label: t.tabEss, n: 7 },
+      { id: "food", label: t.tabFood, n: cnt(1) },
+      { id: "cafe", label: t.tabCafe, n: cnt(2) },
+      { id: "run", label: t.tabRun, n: cnt(3) },
+      { id: "spots", label: t.tabSpots, n: cnt(4) },
+      { id: "ess", label: t.tabEss, n: cnt(5) },
       { id: "routes", label: t.routes, n: null }
     ];
     $("#tabs").innerHTML = items.map(function(it){
@@ -408,6 +426,23 @@
 
   function buildSections(){
     var t = T[lang], order = ["food","cafe","run","spots","ess"];
+    var runFeature = function(){
+      var rl = U.runningLoop; if (!rl) return "";
+      var imgSrc = rl.img[lang] || rl.img.ko;
+      return '<div class="run-feature">' +
+        '<div class="run-head">' +
+          '<div><span class="run-tag">' + esc(rl.tag[lang]) + '</span>' +
+          '<h3 class="run-title">' + esc(rl.title[lang]) + '</h3>' +
+          '<p class="run-meta">' + esc(rl.meta[lang]) + '</p></div>' +
+        '</div>' +
+        '<a class="run-map" href="' + esc(imgSrc) + '" target="_blank" rel="noopener">' +
+          '<img src="' + esc(imgSrc) + '" alt="' + esc(rl.title[lang]) + '" loading="lazy" />' +
+        '</a>' +
+        '<div class="run-tips">' + rl.tips.map(function(tp){
+          return '<div class="run-tip"><h4>' + esc(tp.label[lang]) + '</h4><p>' + esc(tp.body[lang]) + '</p></div>';
+        }).join("") + '</div>' +
+      '</div>';
+    };
     var html = U.cats.map(function(c, i){
       var places = U.places.filter(function(p){ return p.c === c.id; });
       return '<section class="sec" id="cat-' + c.key + '" data-filter="' + order[i] + '">' +
@@ -416,6 +451,7 @@
           '<div class="sec-tt"><h2>' + esc(c.title[lang]) + "</h2><p>" + esc(c.sub[lang]) + "</p></div>" +
           '<div class="sec-art"><img src="' + c.img + '" width="720" height="720" alt="" loading="lazy" /></div>' +
         "</div>" +
+        (c.key === "run" ? runFeature() : "") +
         '<div class="grid">' + places.map(card).join("") + "</div></div></section>";
     }).join("");
     $("#sections").innerHTML = html;

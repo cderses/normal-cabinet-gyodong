@@ -3,7 +3,7 @@
    b: 'f' 대표 유명 / 'h' 숨은 로컬 픽
    route.steps: t 시각 · n 상호(3개국어) · m 한 줄 이유/이동 · q 지도 검색어(클릭 시 지도 이동) */
 window.CURATION = {
-  updated: "2026-11-16",
+  updated: "2026-12-02",
   cats: [
     {
       id: 1, key: "food",
@@ -36,6 +36,38 @@ window.CURATION = {
       img: "assets/cat-essentials.jpg"
     }
   ],
+  runningLoop: {
+    tag: { ko: "SIGNATURE LOOP · 2.3KM", en: "SIGNATURE LOOP · 2.3KM", zh: "招牌环线 · 2.3KM" },
+    title: { ko: "호텔노멀캐비닛 교동 러닝 코스", en: "Hotel Normal Cabinet Gyodong Running Course", zh: "Normal Cabinet 校洞跑步环线" },
+    meta: { ko: "출발·도착 교동2길 29-11 · 1바퀴 약 2.3km (15~20분) · 전 구간 평지", en: "Start & Finish Gyodong 2-gil 29-11 · 1 Loop Approx. 2.3km (15–20 mins) · Flat Terrain", zh: "起点与终点 校洞2街 29-11 · 1圈约 2.3km（15–20分钟）· 全程平路" },
+    img: { ko: "assets/running-course-ko.jpg", en: "assets/running-course-en.jpg", zh: "assets/running-course-en.jpg" },
+    tips: [
+      {
+        label: { ko: "01 · 대구의 어제와 오늘", en: "01 · Old & New Daegu in One Loop", zh: "01 · 一圈尽览大邱的过去与现在" },
+        body: {
+          ko: "오래된 전자상가(교동전자거리)와 전통시장(교동시장), 대구 시민의 휴식처(2·28기념중앙공원), 젊은 에너지의 중심지(동성로)가 2km 남짓한 사각형 안에 모두 담겨 있어 짧은 시간에 대구 원도심의 지리와 분위기를 한눈에 익힐 수 있습니다.",
+          en: "Vintage electronics alleys (Gyodong Electronics Street), a traditional market (Gyodong Market), a civic park (2·28 Memorial Park) and lively Dongseong-ro sit inside one compact loop — the fastest way to read downtown Daegu.",
+          zh: "老旧电子街（校洞电子街）、传统市场（校洞市场）、市民公园（2·28纪念中央公园）与充满活力的东城路都在约2公里见方的环线内，短时间即可读懂大邱老城风貌。"
+        }
+      },
+      {
+        label: { ko: "02 · 거리 조절이 쉬운 루프", en: "02 · Easy-to-Scale Loop", zh: "02 · 自由调节距离的环线" },
+        body: {
+          ko: "태평로·공평로·국채보상로·동성로 보행통로로 이어지는 외곽 네 변(지도 기준 약 2.3km, 내측 약 1.95km) 구조라 컨디션에 맞춰 1~3바퀴를 자유롭게 돌고, 마지막에 교동전자거리 쪽으로 빠져나와 바로 숙소로 복귀하기 편리합니다.",
+          en: "Tracing four flat outer streets (approx. 2.3 km on the map, ~1.95 km inner block), you can easily run 1 to 3 loops depending on your pace and cut straight back through Gyodong Electronics Street to the hotel.",
+          zh: "沿外侧四条平坦道路组成（地图标注约2.3公里，内圈约1.95公里），可根据状态跑1至3圈，最后从校洞电子街穿回民宿。"
+        }
+      },
+      {
+        label: { ko: "03 · 러닝 후 애프터 루틴", en: "03 · Post-Run Routine", zh: "03 · 跑后早午餐动线" },
+        body: {
+          ko: "코스를 마치고 들어오는 교동·공평동·태평로 골목 안쪽에는 감각적인 로스터리 카페(문현사 커피 로스터즈)와 아침 7시 30분부터 여는 브런치 가게(써니씨드업)가 모여 있어, 아침 러닝 직후 샤워하고 모닝커피로 하루를 시작하기 좋은 동선입니다.",
+          en: "Just inside the alleys where the loop finishes sit local roasteries (Munhyeonsa) and early brunch spots (Sunny Seed Up, open 07:30) — shower at the room and step right out for morning coffee.",
+          zh: "跑完回到校洞与周边胡同，巷内聚集着本地烘焙咖啡馆（文贤社）和早7:30营业的早午餐店（Sunny Seed Up），回房冲澡后即可开启晨间咖啡时光。"
+        }
+      }
+    ]
+  },
   places: [
     {
       c: 1, b: "f", n: { ko: "영남막창 교동점", en: "Yeongnam Makchang · Gyodong (영남막창)", zh: "岭南小肠 校洞店 (Yeongnam Makchang)" },
@@ -46,12 +78,12 @@ window.CURATION = {
       t: { ko: "오픈 직후 17시나 21시 이후가 여유", en: "Go at 17:00 or after 21:00", zh: "17点刚开门或21点后较空" }
     },
     {
-      c: 1, b: "h", n: { ko: "막삼가", en: "Mak Samga (막삼가)", zh: "幕三街 (Mak Samga)" },
+      c: 1, b: "h", n: { ko: "막삼가 (대구교동본점)", en: "Mak Samga · Gyodong (막삼가)", zh: "幕三街 校洞总店 (Mak Samga)" },
       w: { ko: "도보 2분", en: "2 min walk", zh: "步行 2 分钟" }, d: "0.1km",
       a: "대구 중구 교동길 70 1층",
       h: { ko: "매일 17:00–24:00", en: "Daily 17:00–24:00", zh: "每日 17:00–24:00" },
-      s: { ko: "막창과 삼겹을 함께 굽는 교동 로컬 단골집. 구글 4.9(리뷰 424) — 관광 리스트보다 이웃 발길이 많은 곳.", en: "A neighbourhood favourite grilling makchang and pork belly together. Google 4.9 (424 reviews) — more repeat locals than tourist lists.", zh: "小肠与五花肉同烤的本地常客店谷歌4.9分（424条），回头客比游客更多。" },
-      t: { ko: "2인 이상이면 막창·삼겹 반반", en: "For two, order half intestine, half belly", zh: "两人可点半半小肠五花" }
+      s: { ko: "숙성–스팀–그릴링 3단 공정으로 잡내 없이 쫄깃하게 구워 내는 로컬 막창 전문점. 막창순대·불오징어·김치말이국수 곁들임 조합도 뛰어나다.", en: "A local makchang specialist using a three-step aging, steaming and grilling process for clean, chewy texture, with makchang sundae, spicy squid and kimchi noodles.", zh: "经过熟成—蒸制—炭烤三道工序、毫无腥味且弹牙的校洞本地烤小肠专门店，小肠血肠、辣炒鱿鱼与泡菜冷面搭配也很出色。" },
+      t: { ko: "콜키지 무료 · 캐치테이블 원격 줄서기 지원", en: "Free corkage · CatchTable remote waitlist", zh: "免费自带酒水 · 支持 CatchTable 远程排号" }
     },
     {
       c: 1, b: "h", n: { ko: "남도횟집 (교동시장)", en: "Namdo Hoetjip · Gyodong Market (남도횟집)", zh: "南道生鱼店（校洞市场）(Namdo Hoetjip)" },
@@ -72,10 +104,10 @@ window.CURATION = {
     {
       c: 1, b: "f", n: { ko: "동아식당", en: "Donga Sikdang (동아식당)", zh: "东阿食堂 (Donga Sikdang)" },
       w: { ko: "도보 5분", en: "5 min walk", zh: "步行 5 分钟" }, d: "0.3km",
-      a: "대구 중구 국채보상로125길 14",
+      a: "대구 중구 국채보상로125길 14 (공평동)",
       h: { ko: "매일 11:30–20:00", en: "Daily 11:30–20:00", zh: "每日 11:30–20:00" },
-      s: { ko: "고등어소면 하나로 국채보상공원 앞 카페 상권을 연 집. 10석 남짓이라 평일도 웨이팅.", en: "One bowl of mackerel somyeon made this corner a café district. About ten seats, so even weekdays bring a wait.", zh: "凭一碗鲭鱼素面带火了国债报偿公园一带。只有十来席，平日也要排队。" },
-      t: { ko: "이름 적어두고 근처 카페 다녀오기", en: "Leave your name, wait in a café", zh: "登记后去附近咖啡馆等" }
+      s: { ko: "옛 '동아목공' 간판을 살린 레트로 공간에서 경상도 식재료로 퓨전 한식을 선보인다. 가시를 발라 유자 제스트를 곁들인 고등어 소면·된장 비빔면·김치볶음밥·계란김밥 단 4가지로 승부.", en: "Retro facade keeping the old 'Donga Woodwork' sign, serving just four dishes: deboned mackerel somyeon with yuzu zest, doenjang noodles, kimchi fried rice and egg gimbap.", zh: "保留旧“东阿木工”招牌的复古空间，专做鲭鱼素面（配柚子皮屑）、大酱拌面、泡菜炒饭、鸡蛋紫菜包饭四道料理，翻台较快。" },
+      t: { ko: "좌석이 아담하나 회전율이 빠른 편 · 이름 적고 대기", en: "Small dining room, fast turnover — put your name down", zh: "座位不多但翻台快，可先登记候位" }
     },
     {
       c: 1, b: "h", n: { ko: "교동따로식당", en: "Gyodong Ddaro Sikdang (교동따로식당)", zh: "校洞分碗汤饭 (Gyodong Ddaro)" },
@@ -100,6 +132,78 @@ window.CURATION = {
       h: { ko: "16:00–21:00 · 일 휴무", en: "16:00–21:00 · closed Sun", zh: "16:00–21:00 · 周日休" },
       s: { ko: "1976년부터 이어온 뭉티기·오드레기 노포. 당일 도축분이 떨어지면 끝이라 이른 저녁이 안전.", en: "A 1976 institution for raw beef and odregi. When the day's beef runs out it closes, so go early evening.", zh: "1976年开业的生牛肉老店。当天肉卖完就打烊，傍晚早点去最稳。" },
       t: { ko: "냄새가 배니 외출 전엔 피하기", en: "Smoky clothes — not before an outing", zh: "油烟味重，外出前别去" }
+    },
+    {
+      c: 1, b: "f", n: { ko: "부산안면옥", en: "Busan Anmyeonok (부산안면옥)", zh: "釜山安面屋 (Busan Anmyeonok)" },
+      w: { ko: "도보 5분", en: "5 min walk", zh: "步行 5 分钟" }, d: "0.3km",
+      a: "대구 중구 국채보상로125길 4-1 (공평동)",
+      h: { ko: "4월–9월 운영 · 10월–3월 계절 휴업", en: "Apr–Sep · closed Oct–Mar (seasonal)", zh: "4–9月营业 · 10–3月季节性休业" },
+      s: { ko: "1905년 계보를 이어 1969년부터 대구에서 4대째 자리를 지켜온 평양냉면 노포. 한우 양지 육수와 메밀 면발, 식전 한우 사골 온육수가 매력.", en: "A fourth-generation Pyongyang-style cold noodle house since 1969 (roots to 1905). Clear Hanwoo beef brisket broth, fragrant buckwheat noodles and warm bone broth before the meal.", zh: "承袭1905年脉络、自1969年起在大邱坚守四代的平壤冷面老店。韩牛胸肉清汤配荞麦面，餐前热牛骨汤暖胃。" },
+      t: { ko: "매년 10월–3월 계절 휴업 — 봄~가을 방문 추천", en: "Seasonal closure Oct–Mar — visit spring through autumn", zh: "每年10月至次年3月休业，推荐春夏秋到访" }
+    },
+    {
+      c: 1, b: "h", n: { ko: "강산면옥 본점", en: "Gangsan Myeonok · Main (강산면옥)", zh: "江山面屋 总店 (Gangsan Myeonok)" },
+      w: { ko: "도보 3분", en: "3 min walk", zh: "步行 3 分钟" }, d: "0.2km",
+      a: "대구 중구 교동길 27-8 (교동)",
+      h: { ko: "매일 11:00–21:00", en: "Daily 11:00–21:00", zh: "每日 11:00–21:00" },
+      s: { ko: "교동 귀금속 골목 안쪽의 대표 냉면 노포. 밀가루 없이 메밀과 고구마 전분으로 뽑은 평양식 면에 한우·채소 육수를 곁들인다.", en: "A classic cold-noodle institution tucked in Gyodong's jewelry alley. Flour-free buckwheat and sweet-potato starch noodles in deep beef and vegetable broth.", zh: "藏在校洞首饰巷内的代表性冷面老店。不含面粉、以荞麦和红薯淀粉制面的平壤风味，搭配韩牛蔬菜高汤。" },
+      t: { ko: "과일·채소 숙성 비빔냉면과 김치말이냉면도 인기", en: "Fruit-aged bibim and kimchi cold noodles are popular too", zh: "果蔬发酵拌冷面和泡菜冷面也很受欢迎" }
+    },
+    {
+      c: 1, b: "h", n: { ko: "바밤", en: "Babam (바밤)", zh: "Babam 熟成生鱼片 (바밤)" },
+      w: { ko: "도보 3분", en: "3 min walk", zh: "步行 3 分钟" }, d: "0.2km",
+      a: "대구 중구 교동3길 26 (교동)",
+      h: { ko: "저녁 영업 · 주말 웨이팅 잦음", en: "Evening · busy on weekends", zh: "晚间营业 · 周末常排队" },
+      s: { ko: "교동 메인 골목의 아담하고 내공 있는 숙성회 로컬 횟집. 제철 대방어와 숙성회, 부위별 설명, 푸짐한 스끼다시와 서더리 매운탕 칼국수 마무리.", en: "An intimate Gyodong aged-sashimi spot. Seasonal yellowtail and aged fish with cut-by-cut explanations, generous sides and spicy fish-bone kalguksu to finish.", zh: "校洞主巷内小而扎实的熟成生鱼片店。时令大鰤鱼、按部位讲解、丰盛小菜与鲜辣鱼骨刀削面收尾。" },
+      t: { ko: "주말 저녁엔 이른 방문이나 웨이팅 감안", en: "Arrive early on weekend evenings", zh: "周末晚间建议早些前往" }
+    },
+    {
+      c: 1, b: "h", n: { ko: "츄카소바 설철수 (북성로 본점)", en: "Chukasoba Seolcheolsu · Bukseongno (츄카소바 설철수)", zh: "中华荞麦面 薛哲洙 北城路总店" },
+      w: { ko: "도보 11분", en: "11 min walk", zh: "步行 11 分钟" }, d: "0.7km",
+      a: "대구 중구 북성로 68-2 1층 (북성로2가)",
+      h: { ko: "점심·저녁 · 웨이팅 맛집", en: "Lunch & dinner · popular queue", zh: "午晚餐 · 人气排队店" },
+      s: { ko: "옛 북성로 공구골목 건물과 간판 흔적을 살려낸 정통 일본식 라멘집. 돼지뼈를 오래 우려낸 녹진한 국물에 간장 타래·두꺼운 면·시금치·차슈의 '이에케 라멘'.", en: "Authentic Japanese iekei ramen in a preserved Bukseong-no tool-alley building — rich long-simmered pork broth, soy tare, thick noodles, spinach and chashu.", zh: "保留北城路五金老巷建筑痕迹的正宗日式家系拉面店。浓厚猪骨汤配酱油汁、粗面、菠菜与叉烧。" },
+      t: { ko: "오픈 주방 다찌 좌석 중심 — 혼밥 여행자에 추천", en: "Counter seating facing the open kitchen — great solo", zh: "开放式吧台为主，非常适合独自旅行者" }
+    },
+    {
+      c: 1, b: "h", n: { ko: "노세콘도 (Nosecondo)", en: "Nosecondo (노세콘도)", zh: "Nosecondo 意面餐酒馆" },
+      w: { ko: "도보 10분", en: "10 min walk", zh: "步行 10 分钟" }, d: "0.7km",
+      a: "대구 중구 서성로16길 78 BRICK 2층 (대안동)",
+      h: { ko: "저녁 다이닝 · 와인 페어링", en: "Dinner dining & wine", zh: "晚餐意面与葡萄酒" },
+      s: { ko: "경상감영공원·북성로 인근 벽돌 건물 2층의 생면 파스타 & 와인 다이닝. 크림 파파르델레, 한우 카르파치오, 부라타 치즈 등 완성도 높은 메뉴.", en: "Fresh-pasta and wine dining on the 2nd floor of a vintage brick building near Gamyeong Park — cream pappardelle, Hanwoo carpaccio and burrata.", zh: "庆尚监营公园附近砖楼二层的手工鲜意面与葡萄酒餐吧。奶油宽面、韩牛生牛肉片与布拉塔奶酪水准在线。" },
+      t: { ko: "세련된 가구와 분위기 — 데이트·특별한 저녁에 추천", en: "Thoughtful interiors — ideal for a date or special dinner", zh: "空间与家具考究，适合约会或特别的晚餐" }
+    },
+    {
+      c: 1, b: "f", n: { ko: "군위식당", en: "Gunwi Sikdang (군위식당)", zh: "军威食堂 (Gunwi Sikdang)" },
+      w: { ko: "도보 9분", en: "9 min walk", zh: "步行 9 分钟" }, d: "0.6km",
+      a: "대구 중구 경상감영길 101 중앙상가 1층 (포정동)",
+      h: { ko: "09:00–20:00 · 수 휴무", en: "09:00–20:00 · closed Wed", zh: "09:00–20:00 · 周三休" },
+      s: { ko: "경상감영공원 옆 골목 50년 노포. 잡내 없이 부드러운 수육과 진하고 깔끔한 국물, 직접 담근 김치가 어우러진 '고기밥(수육백반)'이 대표 메뉴.", en: "A 50-year institution beside Gamyeong Park. Tender boiled pork, clean deep broth and house kimchi served as 'gogi-bap'.", zh: "庆尚监营公园旁50年老店。软嫩白切肉配清澈浓汤与自制泡菜的“肉汤饭”是招牌。" },
+      t: { ko: "오전 9시 오픈 — 아침 식사나 혼밥 코스로 딱", en: "Opens at 09:00 — great for breakfast or solo dining", zh: "早上9点开门，适合早餐或独自用餐" }
+    },
+    {
+      c: 1, b: "f", n: { ko: "국일따로국밥", en: "Gukil Ddaro Gukbap (국일따로국밥)", zh: "国一分碗汤饭 (Gukil Ddaro)" },
+      w: { ko: "도보 10분", en: "10 min walk", zh: "步行 10 分钟" }, d: "0.6km",
+      a: "대구 중구 국채보상로 571 (전동)",
+      h: { ko: "24시간 연중무휴", en: "24 hours, every day", zh: "24 小时全年无休" },
+      s: { ko: "3대째 가업을 이어온 대구식 육개장(따로국밥)의 상징적 노포. 얼큰하고 감칠맛 나는 소고기 국물과 밥을 따로 내어주며 선지 유무 선택 가능.", en: "Three generations of Daegu's signature spicy beef soup served separately from rice, with optional blood curd or noodles.", zh: "传承三代的大邱式香辣牛肉汤饭代表老店。汤饭分盛，可选加不加血肠或换成面条。" },
+      t: { ko: "24시간 운영 — 이른 새벽 도착이나 심야 해장에", en: "Open 24h — ideal for dawn arrivals or late-night recovery", zh: "24小时营业，适合凌晨抵达或深夜解酒" }
+    },
+    {
+      c: 1, b: "h", n: { ko: "티끌모아 생고기육회", en: "Tikkeulmoa Raw Beef & Yukhoe (티끌모아 생고기육회)", zh: "积少成多 生牛肉与拌生牛肉" },
+      w: { ko: "차 5분 · 도보 16분", en: "5 min by car · 16 on foot", zh: "车程 5 分钟 · 步行 16 分钟" }, d: "1.1km",
+      a: "대구 북구 칠성남로 189 (칠성동2가)",
+      h: { ko: "저녁 운영 · 사전 예약 가능", en: "Evening · reservations available", zh: "晚间营业 · 可提前预约" },
+      s: { ko: "대구역 인근 칠성동에서 대구 향토 별미 뭉티기(생고기)와 육회를 캐주얼하게 즐기는 정겨운 로컬 맛집.", en: "A relaxed neighbourhood spot near Daegu Station for Daegu's signature mungtigi (fresh raw beef) and yukhoe.", zh: "大邱站附近七星洞的亲切本地小馆，轻松品尝大邱特色生牛肉（Mungtigi）与韩式拌生牛肉。" },
+      t: { ko: "사전 예약 가능 — 저녁 뭉티기 코스로 일정 잡기 좋음", en: "Book ahead to lock in your evening mungtigi stop", zh: "支持提前预约，方便安排晚餐生牛肉行程" }
+    },
+    {
+      c: 1, b: "h", n: { ko: "녹양 (녹양구이)", en: "Nokyang Gui (녹양구이)", zh: "绿杨烤肉 (Nokyang)" },
+      w: { ko: "도보 10분", en: "10 min walk", zh: "步行 10 分钟" }, d: "0.7km",
+      a: "대구 중구 향촌동 74-5",
+      h: { ko: "매일 12:00–22:30", en: "Daily 12:00–22:30", zh: "每日 12:00–22:30" },
+      s: { ko: "경상감영공원·향촌문화관 인근에서 오랜 세월 사랑받아 온 향촌동 고기구이 노포. 레트로하고 활기찬 골목 분위기.", en: "A long-loved Xiangchon-dong grilled-meat institution near Gamyeong Park, with lively retro alley energy.", zh: "庆尚监营公园与香村文化馆旁备受喜爱的烤肉老店，充满复古热闹的胡同氛围。" },
+      t: { ko: "낮 12시부터 운영·사전 예약 가능 — 점심부터 야식까지", en: "Open from noon with reservations — lunch to late dinner", zh: "中午12点起营业且可预约，午餐到夜宵皆宜" }
     },
 
     {
@@ -158,7 +262,63 @@ window.CURATION = {
       s: { ko: "바리스타·문화기획자·예술가가 함께 만든 유럽 감성 카페. 초코 카스테라와 아르티 라테가 시그니처.", en: "A European-feel café run by a barista, a cultural planner and an artist — chocolate kasutera and the Arti latte.", zh: "由咖啡师、文化策划人和艺术家共同打造的欧式咖啡馆。巧克力长崎蛋糕与Arti拿铁是招牌。" },
       t: { ko: "봉산문화거리 산책과 함께", en: "Pair with the Bongsan art street", zh: "与凤山文化街散步一起" }
     },
+    {
+      c: 2, b: "h", n: { ko: "쉘터 바이닐펍 (Shelter. vinyl pub)", en: "Shelter. Vinyl Pub (쉘터 바이닐펍)", zh: "Shelter 黑胶酒吧" },
+      w: { ko: "도보 3분", en: "3 min walk", zh: "步行 3 分钟" }, d: "0.2km",
+      a: "대구 중구 교동3길 36 (교동)",
+      h: { ko: "야간 운영 · 교동 바이닐 펍", en: "Evening · vinyl pub", zh: "夜间营业 · 校洞黑胶酒吧" },
+      s: { ko: "아날로그 LP 사운드에 집중하며 술 한잔 기울이는 교동의 대표 바이닐 펍. 자리 없을 땐 서서 리듬을 타다 앉을 만큼 자유로운 분위기.", en: "Gyodong's signature vinyl pub focused on warm analog LP sound — relaxed enough to stand and sway until a seat opens.", zh: "专注模拟黑胶音质的校洞代表性黑胶酒吧，没座时大家也会站着随节奏摇摆，氛围自由。" },
+      t: { ko: "번화가에서 벗어나 좋은 음악과 교동의 밤을", en: "Step off the main strip for music and a Gyodong night", zh: "远离喧嚣，用好音乐度过校洞夜晚" }
+    },
+    {
+      c: 2, b: "f", n: { ko: "제임스레코드 (JAMESRECORD)", en: "JAMESRECORD (제임스레코드)", zh: "JAMESRECORD 独立音乐酒吧" },
+      w: { ko: "도보 7분", en: "7 min walk", zh: "步行 7 分钟" }, d: "0.5km",
+      a: "대구 중구 동성로3길 104-14 (공평동)",
+      h: { ko: "야간 운영 · 라이브 & DJ 공연", en: "Evening · live bands & DJs", zh: "夜间营业 · 现场乐队与DJ" },
+      s: { ko: "공평동 옛 주택을 개조해 정원과 복도 구조를 살린 대구 대표 인디 음악 펍 겸 공연 공간. 본관과 '소리정원'이 연결된다.", en: "A converted old house in Gongpyeong-dong keeping its courtyard ('Sori Garden') and corridor, hosting indie live sets and DJs.", zh: "由公平洞老宅改建、保留庭院“声音庭院”与走廊结构的大邱代表独立音乐酒吧兼演出空间。" },
+      t: { ko: "대구 로컬 음악 신의 생생한 라이브 경험", en: "Catch Daegu's live indie music scene up close", zh: "近距离体验大邱本地独立音乐现场" }
+    },
+    {
+      c: 2, b: "h", n: { ko: "문현사 커피 로스터즈", en: "Munhyeonsa Coffee Roasters (문현사 커피 로스터즈)", zh: "文贤社咖啡烘焙 (Munhyeonsa)" },
+      w: { ko: "도보 6분", en: "6 min walk", zh: "步行 6 分钟" }, d: "0.4km",
+      a: "대구 중구 동성로3길 9-5 (공평동)",
+      h: { ko: "로스터리 카페 · 낮~저녁", en: "Roastery café · daytime", zh: "烘焙咖啡馆 · 日间至傍晚" },
+      s: { ko: "직접 로스팅한 스페셜티 원두와 고풍스럽고 개성 있는 인테리어가 어우러진 동성로의 로컬 로스터리 카페.", en: "A local specialty roastery in Dongseong-no pairing house-roasted beans with a calm, antique-toned interior.", zh: "自家烘焙精品豆与古朴个性室内设计相融的东城路本地烘焙咖啡馆。" },
+      t: { ko: "프랜차이즈 대신 깊이 있는 모닝·로스터리 커피", en: "Deep, house-roasted coffee instead of chains", zh: "告别连锁店，喝一杯有深度的本地手冲或浓缩" }
+    },
+    {
+      c: 2, b: "h", n: { ko: "써니씨드업 (Sunny Seed Up)", en: "Sunny Seed Up (써니씨드업)", zh: "Sunny Seed Up 早午餐" },
+      w: { ko: "도보 9분", en: "9 min walk", zh: "步行 9 分钟" }, d: "0.6km",
+      a: "대구 중구 태평로28길 14 1층 (태평로2가)",
+      h: { ko: "07:30 오픈 · 월 휴무", en: "Opens 07:30 · closed Mon", zh: "07:30 开门 · 周一休" },
+      s: { ko: "북성로와 맞닿은 태평로 골목의 산뜻한 로컬 브런치 & 커피 공간. 그릴드 치킨 후무스, 오일 파스타, 리조또와 커피·와인.", en: "A bright local brunch & coffee spot on Taepyeong-ro with grilled chicken hummus, oil pasta, risotto, coffee and wine.", zh: "毗邻北城路的清爽早午餐与咖啡空间，提供烤鸡鹰嘴豆泥、蒜香意面、烩饭以及咖啡和葡萄酒。" },
+      t: { ko: "오전 7시 30분 오픈 — 모닝 러닝 후 브런치 추천", en: "Opens 07:30 — ideal post-run breakfast or brunch", zh: "早上7:30营业，最适合晨跑后来一顿早午餐" }
+    },
+    {
+      c: 2, b: "h", n: { ko: "카페향촌", en: "Cafe Hyangchon (카페향촌)", zh: "咖啡香村 (Cafe Hyangchon)" },
+      w: { ko: "도보 12분", en: "12 min walk", zh: "步行 12 分钟" }, d: "0.8km",
+      a: "대구 중구 서성로14길 74 (향촌동)",
+      h: { ko: "낮~저녁 · 한옥 카페", en: "Daytime · hanok café", zh: "日间至傍晚 · 韩屋咖啡馆" },
+      s: { ko: "경상감영공원 뒤편 향촌동 골목에 고즈넉하게 자리 잡은 따뜻한 감성의 한옥 카페. 스콘·휘낭시에·마들렌과 커피·티·맥주.", en: "A quiet hanok café tucked behind Gamyeong Park serving scones, financiers, madeleines, coffee, tea and beer.", zh: "静卧在庆尚监营公园后方香村洞胡同里的温暖韩屋咖啡馆，供应司康、费南雪、玛德琳与咖啡茶酒。" },
+      t: { ko: "경상감영공원·근대골목 산책 도중 쉬어가기", en: "A calm pause during your Gamyeong & alley walk", zh: "逛庆尚监营公园与近代胡同时的歇脚好去处" }
+    },
+    {
+      c: 2, b: "h", n: { ko: "히어히어 홈앤스튜디오 (히어히어프렌즈홈)", en: "HereHere Home & Studio (히어히어 홈앤스튜디오)", zh: "HereHere Home & Studio" },
+      w: { ko: "도보 10분", en: "10 min walk", zh: "步行 10 分钟" }, d: "0.7km",
+      a: "대구 중구 북성로 86-2 (북성로1가)",
+      h: { ko: "낮~저녁 · 카페 & 소품샵", en: "Daytime · café & lifestyle shop", zh: "日间 · 咖啡馆与杂货店" },
+      s: { ko: "시간이 머문 북성로 옛 건물에 자리한 로컬 카페 겸 라이프스타일 스폿. 시그니처 '녹꿀레'·'우베크림라떼'와 소품샵 '물비늘'을 함께 운영.", en: "A café and lifestyle shop in a vintage Bukseong-no building — try signature 'Nokkulé' or Ube Cream Latte and browse 'Mulbineul' goods.", zh: "开在北城路老建筑里的本地咖啡与生活方式空间，招牌饮品“Nokkulé”与紫薯奶盖拿铁值得一试，店内还有“Mulbineul”杂货店。" },
+      t: { ko: "북성로 산책 중 커피와 로컬 굿즈 구경을 한 번에", en: "Coffee and local objects in one Bukseong-no stop", zh: "北城路散步时可一次享受咖啡与本地小物" }
+    },
 
+    {
+      c: 3, b: "f", n: { ko: "호텔노멀캐비닛 교동 러닝 루프", en: "Normal Cabinet Gyodong Running Loop (교동 러닝코스)", zh: "Normal Cabinet 校洞跑步环线" },
+      w: { ko: "숙소 앞 출발", en: "Start at the hotel", zh: "酒店门口出发" }, d: { ko: "약 2.3km · 15~20분 · 전 구간 평지", en: "approx. 2.3 km · 15–20 min · flat", zh: "约 2.3 公里 · 15–20 分钟 · 全程平路" },
+      a: "대구 중구 교동2길 29-11",
+      h: { ko: "24시간 · 1~3바퀴 조절 가능", en: "24 h · scale 1–3 loops", zh: "24 小时 · 可自由跑 1–3 圈" },
+      s: { ko: "교동전자거리·교동시장·2·28기념중앙공원·동성로를 한 번에 도는 사각 루프. 외곽 네 변 약 2.3km(내측 약 1.95km)로 대구 원도심을 한눈에 익힌다.", en: "A flat square loop linking Gyodong Electronics Street, Gyodong Market, 2·28 Memorial Park and Dongseong-ro — approx. 2.3 km per lap.", zh: "串联校洞电子街、校洞市场、2·28纪念中央公园与东城路的平路环线，每圈约2.3公里，一眼看尽大邱老城。" },
+      t: { ko: "컨디션 맞춰 1~3바퀴 후 교동전자거리로 바로 복귀", en: "Run 1–3 laps, cut back via Electronics Street", zh: "跑1–3圈后从电子街穿回民宿" }
+    },
     {
       c: 3, b: "f", n: { ko: "국채보상운동기념공원", en: "Gukchae Bosang Memorial Park (국채보상공원)", zh: "国债报偿运动纪念公园 (Gukchae Bosang Park)" },
       w: { ko: "도보 12분", en: "12 min walk", zh: "步行 12 分钟" }, d: { ko: "0.8km · 둘레 1km", en: "0.8 km · 1 km loop", zh: "0.8 公里 · 环路 1 公里" },
